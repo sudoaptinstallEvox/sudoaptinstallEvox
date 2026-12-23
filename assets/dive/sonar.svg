@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" role="img" aria-label="Contribution sonar, waiting for its first reading">
+<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#0d4055"/><stop offset="1" stop-color="#051827"/></linearGradient>
+<linearGradient id="rock" x2="0" y2="1"><stop stop-color="#c9776b" stop-opacity=".75"/><stop offset="1" stop-color="#0d4055" stop-opacity=".5"/></linearGradient>
+<linearGradient id="ping"><stop stop-color="#7fe0d0" stop-opacity="0"/><stop offset="1" stop-color="#7fe0d0" stop-opacity=".3"/></linearGradient></defs>
+<style>.p{animation:p 9s linear infinite}@keyframes p{from{transform:translateX(0)}to{transform:translateX(800px)}}@media (prefers-reduced-motion:reduce){.p{display:none}}</style>
+<rect width="880" height="400" rx="14" fill="url(#sea)"/>
+<svg x="40" y="130" width="800" height="140"><rect class="p" x="-120" width="120" height="100%" fill="url(#ping)"/></svg>
+<text x="440" y="190" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">Sonar warming up</text><text x="440" y="226" font-size="20" font-weight="400" fill="#9cc9cf" text-anchor="middle">First reading lands when the workflow runs.</text></svg>
