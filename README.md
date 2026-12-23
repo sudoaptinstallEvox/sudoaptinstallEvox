@@ -4,7 +4,7 @@
   <h1>3vox</h1>
   <p>Full Stack Developer • Cybersecurity Enthusiast • System Programmer</p>
   <p>
-    <a href="https://github.com/3vox">
+    <a href="https://github.com/sudoaptinstallEvox">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
     </a>
     <a href="https://discord.gg/E2pkZacuWy">
