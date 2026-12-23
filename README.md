@@ -1,94 +1,102 @@
- <div align="center">
-  <img src="./assets/head/github_banner_readme.gif" width="100%" alt="3vox Banner">
+<div align="center">
+  <img src="./assets/head/github_banner_readme.gif" width="100%" alt="3vox, cybersecurity enthusiast and software developer">
   <br><br>
-  <h1>3vox</h1>
-  <p>Full Stack Developer • Cybersecurity Enthusiast • System Programmer</p>
+  <p><b>I build software from the interface down to the system, then look for ways it breaks.</b></p>
   <p>
-    <a href="https://github.com/sudoaptinstallEvox">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-    </a>
-    <a href="https://discord.gg/E2pkZacuWy">
-      <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-    </a>
+    <a href="https://discord.gg/E2pkZacuWy"><img src="https://img.shields.io/badge/Discord-0d4055?style=for-the-badge&logo=discord&logoColor=fbe0bd" alt="Join me on Discord"></a>
+    <a href="https://github.com/sudoaptinstallEvox?tab=repositories"><img src="https://img.shields.io/badge/Repositories-c9776b?style=for-the-badge&logo=github&logoColor=white" alt="Browse my repositories"></a>
   </p>
 </div>
 
----
+## The dive
 
-## About
+"Full stack" usually stops at the server. I like to keep going down.
 
-Developer interested in software engineering, system programming and cybersecurity.
+<img src="./assets/dive/depth.svg" width="100%" alt="My stack by depth. Surface: HTML, CSS, JavaScript, TypeScript. Twilight: Node.js, Express, PHP, Python. Midnight: Rust, Java, Lua, Linux. Abyss: cybersecurity, OSINT, abuse protection.">
 
-I enjoy building tools, exploring new technologies and developing projects focused on performance, automation and practical solutions.
+## Platine Bot
 
-## Projects
+An all-in-one Discord bot with its own web dashboard, written in Python with discord.py and aiohttp. The dashboard uses no front-end framework.
 
-<div align="center">
-  <a href="https://github.com/sudoaptinstallEvox/discord-bot">
-    <img src="https://img.shields.io/badge/Platine%20Bot-5865F2?style=for-the-badge" alt="Platine Bot">
-  </a>
-</div>
+**[Read the source](https://github.com/sudoaptinstallEvox/discord-bot)**
 
-**Platine Bot**
+| Depth | What's there |
+| :-- | :-- |
+| **Surface** | Web dashboard with Discord login, in French and English, light or dark |
+| **Twilight** | Tickets, levels, economy, giveaways, YouTube and Twitch alerts, custom commands |
+| **Midnight** | Server backup and restore, local storage or MongoDB |
+| **Abyss** | Anti-raid, anti-nuke, automod, join captcha, honeypot |
 
-Open-source Discord bot project. This repository contains the bot's source code, available for anyone to explore, use and contribute to.
+<details>
+<summary><b>How the anti-nuke thinks</b></summary>
+<br>
 
-Built with a focus on functionality, customization and maintainability.
+One deleted channel is housekeeping. Several in a row, from the same account, is an attack. So the bot doesn't judge actions one by one: it reads the audit log and gives each action a weight.
 
-## Tech Stack
+| Action | Weight |
+| :-- | :-: |
+| Channel, role or emoji deleted, webhook touched, member banned | 2 |
+| Member kicked, channel or role created or edited, permissions changed | 1 |
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,php,rust,lua,html,css,nodejs,express&perline=8" alt="Tech Stack">
-</div>
+With combo detection on, everything one account does within a minute is added up. At 10 by default, the bot treats it as a critical incident and steps in. Each type of action also has its own limit.
 
-## Operating Systems
+The code is in [`securite/protections/destruction.py`](https://github.com/sudoaptinstallEvox/discord-bot/blob/main/securite/protections/destruction.py).
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian&perline=8" alt="Operating Systems">
-</div>
+</details>
 
-## Tools
+<details>
+<summary><b>Run it yourself</b></summary>
+<br>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,blender,robloxstudio,postman,docker&perline=8" alt="Tools">
-</div>
+You need Python 3.11 or newer.
 
-## Cloud & Services
+```bash
+git clone https://github.com/sudoaptinstallEvox/discord-bot
+cd discord-bot
+pip install -r requirements.txt
+cp .env.example .env   # add your bot token here
+python main.py
+```
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=github,discord,cloudflare,vercel,netlify&perline=8" alt="Cloud and Services">
-</div>
+The intents, owner ID and dashboard settings are covered in the [bot's README](https://github.com/sudoaptinstallEvox/discord-bot#readme).
 
-## Focus
+</details>
 
-- Full Stack Development
-- System Programming
-- Cybersecurity & OSINT
-- Automation & Tool Development
-- Software Architecture
-- Performance & Optimization
+Free to use, modify and share with credits kept. Reselling the code is not allowed. Code signed **j6hf**.
 
-## GitHub Statistics
+## Sonar
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=3vox&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3vox&layout=compact&hide_border=true&theme=transparent" alt="Top Languages">
-  <br>
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=3vox&hide_border=true&theme=transparent" alt="GitHub Streak">
-</div>
+A year of my contributions, drawn as the seabed. Redrawn every day by [a small script](./scripts/sonar.py) in this repo.
 
-## Experience
+<img src="./assets/dive/sonar.svg" width="100%" alt="My GitHub contributions over the last year, with streak, repositories, stars and top languages">
 
-Developer focused on Full Stack Development, System Programming and Cybersecurity.
+## On board
 
-Building projects around software development, automation, system utilities and security research.
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,js,ts,php,rust,lua,html,css" alt="Python, Java, JavaScript, TypeScript, PHP, Rust, Lua, HTML, CSS"></td>
+  </tr>
+  <tr>
+    <td><b>Runtime</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,docker" alt="Node.js, Express, Docker"></td>
+  </tr>
+  <tr>
+    <td><b>Systems</b></td>
+    <td><img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian" alt="Windows, Linux, Ubuntu, Debian"></td>
+  </tr>
+  <tr>
+    <td><b>Workshop</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,postman,blender,robloxstudio" alt="VS Code, Visual Studio, Git, GitHub, Postman, Blender, Roblox Studio"></td>
+  </tr>
+  <tr>
+    <td><b>Hosting</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cloudflare,vercel,netlify" alt="Cloudflare, Vercel, Netlify"></td>
+  </tr>
+</table>
 
-Always learning, experimenting and improving through practical projects.
+## Send a signal
 
----
+Found a bug in the bot? [Open an issue](https://github.com/sudoaptinstallEvox/discord-bot/issues). For anything else, I'm on [Discord](https://discord.gg/E2pkZacuWy).
 
-<div align="center">
-  <img src="./assets/footer/footer.gif" width="100%" alt="Footer">
-  <br>
-  <sub>Designed and built by 3vox</sub>
-</div>
+<img src="./assets/dive/seabed.svg" width="100%" alt="Designed and built by 3vox">
