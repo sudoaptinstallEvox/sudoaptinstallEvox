@@ -24,14 +24,16 @@ I enjoy building tools, exploring new technologies and developing projects focus
 ## Projects
 
 <div align="center">
-  <a href="https://discord.gg/E2pkZacuWy">
-    <img src="https://img.shields.io/badge/Platine%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Platine Bot">
+  <a href="https://github.com/sudoaptinstallEvox/discord-bot">
+    <img src="https://img.shields.io/badge/Platine%20Bot-5865F2?style=for-the-badge" alt="Platine Bot">
   </a>
 </div>
 
 **Platine Bot**
 
-A Discord bot project focused on powerful features, server management, automation and performance.
+Open-source Discord bot project. This repository contains the bot's source code, available for anyone to explore, use and contribute to.
+
+Built with a focus on functionality, customization and maintainability.
 
 ## Tech Stack
 
